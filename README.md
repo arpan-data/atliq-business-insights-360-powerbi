@@ -36,16 +36,42 @@ These are analytical findings and proposed actions, not claims of implemented bu
 | Supply chain | Where are forecast errors and inventory risks concentrated? | Forecast accuracy, signed net error, absolute error and risk indicators |
 | Executive | What deserves leadership attention? | Consolidated KPIs, market share, revenue mix, top customers and products |
 
-The live report contains the redesigned interface. The previous-edition screenshots are retained below for reference until the updated screenshot gallery is uploaded.
+### Redesigned dashboard gallery
+
+![Executive View](./screenshots/06-executive.webp)
 
 <details>
-<summary>Previous report edition — archived screenshots</summary>
+<summary>Home View</summary>
 
-![Executive View](./Executive_View.png.png)
-![Finance View](./Finance_View.png.png)
-![Sales View](./Sales_View.png.png)
-![Marketing View](./Marketing_View.png.png)
-![Supply Chain View](./Supply_Chain_View.png.png)
+![Home View](./screenshots/01-home.webp)
+
+</details>
+
+<details>
+<summary>Finance View</summary>
+
+![Finance View](./screenshots/02-finance.webp)
+
+</details>
+
+<details>
+<summary>Sales View</summary>
+
+![Sales View](./screenshots/03-sales.webp)
+
+</details>
+
+<details>
+<summary>Marketing View</summary>
+
+![Marketing View](./screenshots/04-marketing.webp)
+
+</details>
+
+<details>
+<summary>Supply Chain View</summary>
+
+![Supply Chain View](./screenshots/05-supply-chain.webp)
 
 </details>
 
