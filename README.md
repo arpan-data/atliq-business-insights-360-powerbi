@@ -1,152 +1,83 @@
-# AtliQ Business Insights 360 | Power BI Business Intelligence Project
+# Business Insights 360 | AtliQ Hardware
 
-### Transforming Business Data into Actionable Insights
+**Power BI · Finance · Commercial performance · Supply chain · Executive reporting**
 
-An interactive Business Intelligence solution developed using **Microsoft Power BI** to analyse business performance across Finance, Sales, Marketing, Supply Chain and Executive functions.
+A guided business intelligence case study, redesigned for my analytics portfolio. The report connects five analytical views around a central business question: **Is revenue growth translating into sustainable profitability?**
 
-The project brings multiple business perspectives into one consolidated reporting solution, helping decision-makers monitor KPIs, evaluate performance and identify areas requiring attention.
+[**Explore the redesigned interactive report →**](https://app.powerbi.com/view?r=eyJrIjoiNmExYjkxZWMtOTc2Ni00ODc3LTk1N2EtMTEwYjI4M2Q3NGM1IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=9a1701e9cb4e644b4c7f)
 
----
+## Executive briefing
 
-## 🚀 Project Dashboard
+| Net sales | Gross margin | Net profit margin | Forecast accuracy |
+| :--- | :--- | :--- | :--- |
+| **$3.74bn** | **38.1%** | **−13.98%** | **81.17%** |
 
-**[🔗 Explore the Interactive Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMTY3NzY4NDItMmFhYi00MzZlLTkwNjYtMGNkOGY4ZjBkOTlhIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)**
+*Report snapshot: FY2022 Est., all regions, customers and products. Forecast accuracy reflects the available actual-demand periods; the full-year financial figures include estimates.*
 
-**[📄 View Project Presentation (PDF)](./AtliQ_Business_Insights_360.pdf)**
+### What the analysis reveals
 
----
+| Finding | Recommended business action |
+| --- | --- |
+| Estimated net sales are $3,736.17M, versus $823.85M in FY2021 (+353.5%). Net profit is still negative at $522.42M loss. | Investigate operating expenses by market and product; prioritize profitable growth rather than revenue alone. |
+| Notebook contributes $1,580.43M of estimated net sales, but has a negative net profit margin of 14.06%. | Review the segment's pricing, cost allocation and operating expenses. |
+| Retailers contribute 71.53% of revenue; the five largest customers contribute 38.2%. | Monitor channel and customer concentration alongside margin performance. |
+| Forecast accuracy is 81.17% versus 80.21% in the prior-year comparison (+0.96 percentage points). Peripherals show a net error of −31.83%. | Investigate demand-planning exceptions and validate stock availability before adjusting replenishment. |
 
-## 📊 Project Overview
+These are analytical findings and proposed actions, not claims of implemented business impact.
 
-The objective was to build an interactive reporting solution that provides visibility into key business metrics and supports performance analysis across different business functions.
+## Explore the report
 
-The dashboard consists of five analytical views:
+| View | Business question | Analytical features |
+| --- | --- | --- |
+| Home | Where should a stakeholder begin? | Navigation icons, report information and project credits |
+| Finance | Is growth profitable? | P&L, net sales trend, benchmark comparisons and drillable matrices |
+| Sales | Which customers and products drive revenue and margin? | Customer and product performance, tolerance parameter, scatter plot and sales breakdown |
+| Marketing | Which markets and products deliver better economics? | Regional and product profitability, gross margin vs net profit, unit economics |
+| Supply chain | Where are forecast errors and inventory risks concentrated? | Forecast accuracy, signed net error, absolute error and risk indicators |
+| Executive | What deserves leadership attention? | Consolidated KPIs, market share, revenue mix, top customers and products |
 
-### 1. Executive Analytics
+The live report contains the redesigned interface. The previous-edition screenshots are retained below for reference until the updated screenshot gallery is uploaded.
 
-A consolidated overview of organisational performance.
+<details>
+<summary>Previous report edition — archived screenshots</summary>
 
-* Net Sales and Gross Margin %
-* Net Profit %
-* Forecast Accuracy
-* Revenue contribution by division and channel
-* Market share trends
-* Top customers and products
+![Executive View](./Executive_View.png.png)
+![Finance View](./Finance_View.png.png)
+![Sales View](./Sales_View.png.png)
+![Marketing View](./Marketing_View.png.png)
+![Supply Chain View](./Supply_Chain_View.png.png)
 
-![Executive Analytics](./Executive_View.png.png)
+</details>
 
-### 2. Finance Analytics
+## Analytical workflow
 
-Evaluates financial performance and profitability.
+1. **Prepare:** Clean and transform source tables in Power Query.
+2. **Model:** Organize fact and dimension tables and define relationships for business reporting.
+3. **Measure:** Use DAX for financial KPIs, fiscal-period comparisons, contribution and forecast metrics.
+4. **Analyze:** Examine revenue, profitability, market share and forecast exceptions across business dimensions.
+5. **Communicate:** Present results through interactive report pages, consistent navigation and a redesigned visual system.
+6. **Publish:** Deploy the report to Power BI Service.
 
-* Profit & Loss analysis
-* Gross Sales and Net Sales
-* Cost of Goods Sold (COGS)
-* Gross Margin and Net Profit
-* Performance comparison against benchmarks
+**Tools:** Power BI Desktop · Power Query · DAX · Data modeling · Power BI Service
 
-![Finance Analytics](./Finance_View.png.png)
+## Interpretation notes
 
-### 3. Sales Analytics
+- BM denotes the selected benchmark (last year or target, depending on the comparison selection).
+- FY2022 Est. is an estimate period, not a fully realized financial year.
+- Forecast accuracy and error metrics should be interpreted using their available actual-demand periods.
+- EI and OOS are report risk indicators for excess inventory and out of stock, not independently verified inventory counts.
+- Financial amounts are in USD; the report uses millions or billions where indicated.
 
-Examines customer and product performance.
+## Resources
 
-* Customer-level sales performance
-* Product and segment analysis
-* Gross Margin contribution
-* Regional and market performance
-* Customer profitability metrics
+- [Interactive Power BI report](https://app.powerbi.com/view?r=eyJrIjoiNmExYjkxZWMtOTc2Ni00ODc3LTk1N2EtMTEwYjI4M2Q3NGM1IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=9a1701e9cb4e644b4c7f)
+- [Original project presentation (PDF)](./AtliQ_Business_Insights_360.pdf)
+- [Original presentation (PPTX)](./AtliQ_Business_Insights_360.pptx)
 
-![Sales Analytics](./Sales_View.png.png)
+## Author & attribution
 
-### 4. Marketing Analytics
+**Arpan Das** — Data Analytics & Business Intelligence
 
-Evaluates product, market and profitability performance.
+[Portfolio](https://arpan-data.github.io/) · [GitHub](https://github.com/arpan-data) · [LinkedIn](https://www.linkedin.com/in/arpan-das-785799379)
 
-* Product segment analysis
-* Regional performance comparison
-* Gross Margin %
-* Net Profit %
-* Unit Economics
-
-![Marketing Analytics](./Marketing_View.png.png)
-
-### 5. Supply Chain Analytics
-
-Monitors forecast quality and operational risks.
-
-* Forecast Accuracy %
-* Net Error
-* Absolute Error
-* Customer-level forecast performance
-* Product-level forecast performance
-* Excess Inventory and Out-of-Stock risk indicators
-
-![Supply Chain Analytics](./Supply_Chain_View.png.png)
-
----
-
-## 🛠️ Tools & Technologies
-
-| Tool               | Application                            |
-| ------------------ | -------------------------------------- |
-| Microsoft Power BI | Interactive dashboards and reporting   |
-| Power Query        | Data cleaning and transformation       |
-| DAX                | Calculated measures and business KPIs  |
-| Data Modelling     | Relationships and analytical structure |
-| Data Visualization | Business performance reporting         |
-
----
-
-## 💡 Business Questions Addressed
-
-* How is the business performing financially?
-* Which customers and products contribute most to revenue?
-* Which markets and product segments perform better?
-* How does revenue translate into gross margin and net profit?
-* How accurate are demand forecasts?
-* Which customers or products show potential inventory risks?
-
----
-
-## 📈 Key Learning Outcomes
-
-Through this project, I strengthened my practical understanding of:
-
-* Building interactive Power BI reports.
-* Transforming and preparing data using Power Query.
-* Developing business measures using DAX.
-* Creating data models and relationships.
-* Selecting KPIs based on business requirements.
-* Communicating analytical findings through dashboards.
-
----
-
-
-## 📁 Project Resources
-
-* 🔗 [Explore Interactive Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMTY3NzY4NDItMmFhYi00MzZlLTkwNjYtMGNkOGY4ZjBkOTlhIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
-* 📄 [View Project Presentation (PDF)](./AtliQ_Business_Insights_360.pdf)
-* 📑 [Download PowerPoint Presentation (PPTX)](./AtliQ_Business_Insights_360.pptx)
-
-### Dashboard Screenshots
-
-* Executive Analytics
-* Finance Analytics
-* Sales Analytics
-* Marketing Analytics
-* Supply Chain Analytics
-
----
-
-## 👨‍💻 Author
-
-**Arpan Das**
-Aspiring Data Analyst | SQL | Power BI | Excel | Python
-
-* GitHub: [arpan-data](https://github.com/arpan-data)
-* LinkedIn: [Arpan Das](https://www.linkedin.com/in/arpan-das-785799379)
-
----
-
-*This is a portfolio project developed for learning and demonstrating practical Business Intelligence and Data Analytics skills.*
+This is a Codebasics-guided training project using the AtliQ Hardware case study. The portfolio edition includes a redesigned report interface and my interpretation of the displayed business metrics. It is not a client engagement.
